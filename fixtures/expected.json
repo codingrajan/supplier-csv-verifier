@@ -1,0 +1,34 @@
+{
+  "sheet_name": "Supplier Data",
+  "headers": ["Part Number", "Quantity", "Description", "Supplier ID", "Requested Date", "Notes"],
+  "data_rows": [
+    [
+      {"value": "000123", "type": "text"},
+      {"value": 12, "type": "number"},
+      {"value": "Widget assembly", "type": "text"},
+      {"value": "1234567890123456", "type": "text"},
+      {"value": "03-04", "type": "text"},
+      {"value": "Priority, deliver to dock 2", "type": "text"}
+    ],
+    [
+      {"value": "000124", "type": "text"},
+      {"value": 7, "type": "number"},
+      {"value": null, "type": "blank"},
+      {"value": "1234567890123457", "type": "text"},
+      {"value": "03-05", "type": "text"},
+      {"value": null, "type": "blank"}
+    ],
+    [
+      {"value": "000125", "type": "text"},
+      {"value": 0, "type": "number"},
+      {"value": "Valve, stainless steel", "type": "text"},
+      {"value": "1234567890123458", "type": "text"},
+      {"value": null, "type": "blank"},
+      {"value": null, "type": "blank"}
+    ]
+  ],
+  "first_data_row": {
+    "A2": {"value": "000123", "type": "text"},
+    "B2": {"value": 12, "type": "number"}
+  }
+}

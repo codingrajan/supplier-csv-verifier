@@ -1,0 +1,4 @@
+Part Number,Quantity,Description,Supplier ID,Requested Date,Notes
+000123,12,Widget assembly,1234567890123456,03-04,"Priority, deliver to dock 2"
+000124,7,,1234567890123457,03-05,
+000125,0,"Valve, stainless steel",1234567890123458,,""

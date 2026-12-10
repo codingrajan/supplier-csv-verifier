@@ -1,0 +1,4 @@
+{
+  "protected_columns": ["Part Number", "Supplier ID", "Requested Date"],
+  "numeric_columns": ["Quantity"]
+}

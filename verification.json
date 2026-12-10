@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checked": 9,
+  "rows": 3,
+  "sheet": "Supplier Data",
+  "csv": "fixtures/sample.csv",
+  "workbook": "sample.xlsx"
+}

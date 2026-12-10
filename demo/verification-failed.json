@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "checked": 0,
+  "row": 2,
+  "column": "A",
+  "header": "Part Number",
+  "cell": "A2",
+  "expected": "000123",
+  "actual": 123,
+  "actual_type": "n",
+  "reason": "Protected value or cell type differs.",
+  "sheet": "Supplier Data",
+  "csv": "fixtures/sample.csv",
+  "workbook": "demo/altered.xlsx"
+}
